@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Show Chart" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles/chart.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/js/chart.js" defer></script>
+  </head>
+  <body>
+    <header style="position: absolute; top: 0; width: 100%">
+      <input type="checkbox" id="myCheckbox1" hidden />
+      <label class="toggle burger" for="myCheckbox1"
+        ><img
+          src="https://www.svgrepo.com/show/506800/burger-menu.svg"
+          width="30vh"
+          height="30vh"
+        />
+      </label>
+      <label class="close" for="myCheckbox1"
+        ><img
+          src="/images/image.png"
+          alt="icon close"
+          width="30vh"
+          height="30vh"
+        />
+      </label>
+
+      <nav class="nav">
+        <div style="margin-right: auto">
+          <a style="text-decoration: none; color: black" href="/index.html"
+            >Ari Ramadhan</a
+          >
+        </div>
+        <div style="margin-right: 20px">
+          <a style="text-decoration: none; color: black" href="about.html"
+            >About</a
+          >
+        </div>
+        <div style="margin-right: 20px">
+          <a style="text-decoration: none; color: black" href="/index.html"
+            >Projects</a
+          >
+        </div>
+        <div style="margin-right: 20px">
+          <a
+            style="text-decoration: none; color: black"
+            href="/views/chart.html"
+            >Charts</a
+          >
+        </div>
+        <div>
+          <a style="text-decoration: none; color: black" href="#contact"
+            >Contact</a
+          >
+        </div>
+      </nav>
+    </header>
+    <main style="background-color: whitesmoke; height: 100%">
+      <div class="main">
+        <div class="main-hero">
+          <div class="item">
+            <label id="lblTitle">Data Penduduk di Provinsi Jawa Barat</label>
+            <select>
+              <option selected disabled>Pilih</option>
+              <option value="2020">2020</option>
+              <option value="2021">2021</option>
+              <option value="2022">2022</option>
+            </select>
+          </div>
+          <div class="item">
+            <canvas style="width: 500px" id="myChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>
