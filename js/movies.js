@@ -1,17 +1,4 @@
 const url = "https://api.themoviedb.org/3/movie/840326";
-// axios
-//   .get(url)
-//   .then((res) => {
-//     console.log(res.data);
-//     const result = res.data.map((user) => {
-//       return { id: user.id, name: user.name, company: user.company.name };
-//     });
-//     console.log(result);
-//   })
-//   .catch((err) => console.log(err));
-
-//"https://api.themoviedb.org/3/movie/now_playing"
-
 const img = document.querySelector("#imgMovie");
 const divTitle = document.querySelector("#divTitle");
 const dtMovie = document.querySelector("#dtMovie");
