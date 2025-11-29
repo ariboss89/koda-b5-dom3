@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-size: 20px;
+  background-color: whitesmoke;
+  font-family: "Nunito";
+  font-size: 24px;
+}
+
+.burger {
+  display: block;
+  padding: 10px;
+}
