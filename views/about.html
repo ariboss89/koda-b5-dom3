@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="About Pages" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Nunito"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/about.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>About</title>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-sky-blue: #6ac5fe;
+        --font-weight-bold: 1000;
+      }
+    </style>
+  </head>
+  <body class="bg-stone-500">
+    <header class="absolute top-0 w-full">
+      <input type="checkbox" id="myCheckbox1" hidden />
+      <label
+        class="flex justify-right lg:flex hidden justify-right bg-sky-blue"
+        class="justify-right"
+        for="myCheckbox1"
+        ><img
+          src="https://www.svgrepo.com/show/506800/burger-menu.svg"
+          width="30vh"
+          height="30vh"
+        />
+      </label>
+      <label class="close" for="myCheckbox1"
+        ><img
+          src="/images/image.png"
+          alt="icon close"
+          width="30vh"
+          height="30vh"
+        />
+      </label>
+
+      <nav class="md:flex hidden lg:flex flex-row p-20">
+        <div class="mr-auto">
+          <a class="decoration-none; color-black-400" href="/index.html"
+            >Ari Ramadhan</a
+          >
+        </div>
+        <div class="mr-20">
+          <a class="decoration-none; color-black-400" href="/views/about.html"
+            >About</a
+          >
+        </div>
+        <div class="mr-20">
+          <a class="decoration-none; color-black-400" href="/views/movies.html"
+            >Movies</a
+          >
+        </div>
+        <div class="mr-20">
+          <a class="decoration-none; color-black-400" href="/views/chart.html"
+            >Charts</a
+          >
+        </div>
+        <div>
+          <a class="decoration-none; color-black-400" href="#contact"
+            >Contact</a
+          >
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div
+        class="grid grid-cols-1 grid-rows-1 gap-10 lg:grid grid-cols-2 grid-rows mt-20 p-30 place-items-center gap-10"
+      >
+        <div
+          class="col-start-1 col-end-2 row-start-1 row-end-2 place-items-left lg:col-start-1 col-end-2 row-start-1 row-end-2 place-items-left"
+        >
+          <h2 class="text-left">About me</h2>
+          <p class="text-justify">
+            I have 3 years experience as professional in fullstack development
+            using .NET Technology, Currently taking certification for mastering
+            javascript and go programming language
+          </p>
+          <button
+            class="bg color-sky-blue border mt-5 w-30 rounded-sm"
+            id="btnResume"
+          >
+            Resume
+          </button>
+        </div>
+        <div class="col-start-2 col-end-3 row-start-1 row-end-2">
+          <div class="rounded-full bg-sky-blue">
+            <img class="rounded-full w-100 h-100" src="/images/arri.png" />
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-rows-1 grid-cols-1 place-items-center">
+        <h1
+          class="text-center col-start-1 col-end-2 row-start-1 row-end-2 color-black-400 font-bold"
+        >
+          Projects
+        </h1>
+      </div>
+
+      <div class="flex place-content-center p-10">
+        <form class="flex flex-col p-10 w-1/2 font-sans">
+          <label class="font-nunito" for="txtName">Name</label>
+          <input class="mb-10 border" type="text" id="txtName" name="txtName" />
+
+          <label class="font-nunito" for="txtEmail">Email</label>
+          <input
+            class="mb-10 border"
+            type="text"
+            id="txtEmail"
+            name="txtEmail"
+          />
+
+          <label class="font-nunitoblack" for="txtName">Message</label>
+          <textarea
+            class="mb-10 border"
+            type="txtMsg"
+            id="txtMsg"
+            name="txtMsg"
+            rows="5"
+          ></textarea>
+
+          <div class="flex flex-row justify-end">
+            <input
+              class="mb-10 font-nunito w-30 border p-1 rounded-sm bg-sky-blue"
+              id="btnSend"
+              class="btn"
+              type="submit"
+              value="Send"
+            />
+          </div>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <div
+        id="contact"
+        class="flex grid-cols-5 grid-rows-1 place-content-center gap-10 mb-30"
+      >
+        <div id="divIg">
+          <img
+            class="block w-10vh h-auto"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/CIS-A2K_Instagram_Icon_%28Black%29.svg/2048px-CIS-A2K_Instagram_Icon_%28Black%29.svg.png"
+            width="50vh"
+          />
+        </div>
+        <div id="divLinkedIn">
+          <img
+            class="block w-10vh h-auto"
+            src="https://cdn3.iconfinder.com/data/icons/2018-social-media-black-and-white-logos/1000/2018_social_media_popular_app_logo_linkedin-512.png"
+            width="50vh"
+          />
+        </div>
+        <div id="divMail">
+          <img
+            class="block w-10vh h-auto"
+            src="https://www.citypng.com/public/uploads/preview/download-letter-email-round-black-icon-png-701751695034643iva2oosqqc.png"
+            width="50vh"
+          />
+        </div>
+      </div>
+      <div class="grid grid-rows-1 w-100%">
+        <svg
+          width="100%"
+          height="100%"
+          viewBox="0 0 1440 344"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M0 258L60 229.333C120 200.667 240 143.333 360 150.5C480 157.667 600 229.333 720 229.333C840 229.333 960 157.667 1080 107.5C1200 57.3333 1320 28.6667 1380 14.3333L1440 0V344H1380C1320 344 1200 344 1080 344C960 344 840 344 720 344C600 344 480 344 360 344C240 344 120 344 60 344H0V258Z"
+            fill="#6ac5fe"
+          />
+
+          <a href="/views/about.html"></a>
+        </svg>
+      </div>
+    </footer>
+  </body>
+</html>
